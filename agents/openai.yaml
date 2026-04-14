@@ -1,0 +1,8 @@
+interface:
+  display_name: "Design For Beauty"
+  short_description: "Use real-world DESIGN.md references for UI direction"
+  brand_color: "#10B981"
+  default_prompt: "Use $design-for-beauty to choose a visual direction from the bundled DESIGN.md references and turn it into project-ready UI guidance or implementation."
+
+policy:
+  allow_implicit_invocation: true

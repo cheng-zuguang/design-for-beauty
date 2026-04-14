@@ -1,0 +1,548 @@
+{
+  "generated_on": "2026-04-14",
+  "source_repository": "https://github.com/VoltAgent/awesome-design-md",
+  "source_directory": "design-md",
+  "count": 60,
+  "entries": [
+    {
+      "slug": "airbnb",
+      "brand": "Airbnb",
+      "category": "Enterprise & Consumer",
+      "summary": "Travel marketplace. Warm coral accent, photography-driven, rounded UI",
+      "local_path": "references/design-md/airbnb/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/airbnb/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/airbnb/"
+    },
+    {
+      "slug": "airtable",
+      "brand": "Airtable",
+      "category": "Design & Productivity",
+      "summary": "Spreadsheet-database hybrid. Colorful, friendly, structured data aesthetic",
+      "local_path": "references/design-md/airtable/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/airtable/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/airtable/"
+    },
+    {
+      "slug": "apple",
+      "brand": "Apple",
+      "category": "Enterprise & Consumer",
+      "summary": "Consumer electronics. Premium white space, SF Pro, cinematic imagery",
+      "local_path": "references/design-md/apple/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/apple/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/apple/"
+    },
+    {
+      "slug": "bmw",
+      "brand": "BMW",
+      "category": "Car Brands",
+      "summary": "Luxury automotive. Dark premium surfaces, precise German engineering aesthetic",
+      "local_path": "references/design-md/bmw/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/bmw/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/bmw/"
+    },
+    {
+      "slug": "cal",
+      "brand": "Cal.com",
+      "category": "Design & Productivity",
+      "summary": "Open-source scheduling. Clean neutral UI, developer-oriented simplicity",
+      "local_path": "references/design-md/cal/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/cal/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/cal/"
+    },
+    {
+      "slug": "claude",
+      "brand": "Claude",
+      "category": "AI & Machine Learning",
+      "summary": "Anthropic's AI assistant. Warm terracotta accent, clean editorial layout",
+      "local_path": "references/design-md/claude/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/claude/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/claude/"
+    },
+    {
+      "slug": "clay",
+      "brand": "Clay",
+      "category": "Design & Productivity",
+      "summary": "Creative agency. Organic shapes, soft gradients, art-directed layout",
+      "local_path": "references/design-md/clay/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/clay/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/clay/"
+    },
+    {
+      "slug": "clickhouse",
+      "brand": "ClickHouse",
+      "category": "Infrastructure & Cloud",
+      "summary": "Fast analytics database. Yellow-accented, technical documentation style",
+      "local_path": "references/design-md/clickhouse/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/clickhouse/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/clickhouse/"
+    },
+    {
+      "slug": "cohere",
+      "brand": "Cohere",
+      "category": "AI & Machine Learning",
+      "summary": "Enterprise AI platform. Vibrant gradients, data-rich dashboard aesthetic",
+      "local_path": "references/design-md/cohere/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/cohere/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/cohere/"
+    },
+    {
+      "slug": "coinbase",
+      "brand": "Coinbase",
+      "category": "Fintech & Crypto",
+      "summary": "Crypto exchange. Clean blue identity, trust-focused, institutional feel",
+      "local_path": "references/design-md/coinbase/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/coinbase/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/coinbase/"
+    },
+    {
+      "slug": "composio",
+      "brand": "Composio",
+      "category": "Infrastructure & Cloud",
+      "summary": "Tool integration platform. Modern dark with colorful integration icons",
+      "local_path": "references/design-md/composio/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/composio/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/composio/"
+    },
+    {
+      "slug": "cursor",
+      "brand": "Cursor",
+      "category": "Developer Tools & Platforms",
+      "summary": "AI-first code editor. Sleek dark interface, gradient accents",
+      "local_path": "references/design-md/cursor/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/cursor/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/cursor/"
+    },
+    {
+      "slug": "elevenlabs",
+      "brand": "ElevenLabs",
+      "category": "AI & Machine Learning",
+      "summary": "AI voice platform. Dark cinematic UI, audio-waveform aesthetics",
+      "local_path": "references/design-md/elevenlabs/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/elevenlabs/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/elevenlabs/"
+    },
+    {
+      "slug": "expo",
+      "brand": "Expo",
+      "category": "Developer Tools & Platforms",
+      "summary": "React Native platform. Dark theme, tight letter-spacing, code-centric",
+      "local_path": "references/design-md/expo/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/expo/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/expo/"
+    },
+    {
+      "slug": "ferrari",
+      "brand": "Ferrari",
+      "category": "Car Brands",
+      "summary": "Luxury automotive. Chiaroscuro black-white editorial, Ferrari Red with extreme sparseness",
+      "local_path": "references/design-md/ferrari/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/ferrari/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/ferrari/"
+    },
+    {
+      "slug": "figma",
+      "brand": "Figma",
+      "category": "Design & Productivity",
+      "summary": "Collaborative design tool. Vibrant multi-color, playful yet professional",
+      "local_path": "references/design-md/figma/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/figma/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/figma/"
+    },
+    {
+      "slug": "framer",
+      "brand": "Framer",
+      "category": "Design & Productivity",
+      "summary": "Website builder. Bold black and blue, motion-first, design-forward",
+      "local_path": "references/design-md/framer/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/framer/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/framer/"
+    },
+    {
+      "slug": "hashicorp",
+      "brand": "HashiCorp",
+      "category": "Infrastructure & Cloud",
+      "summary": "Infrastructure automation. Enterprise-clean, black and white",
+      "local_path": "references/design-md/hashicorp/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/hashicorp/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/hashicorp/"
+    },
+    {
+      "slug": "ibm",
+      "brand": "IBM",
+      "category": "Enterprise & Consumer",
+      "summary": "Enterprise technology. Carbon design system, structured blue palette",
+      "local_path": "references/design-md/ibm/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/ibm/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/ibm/"
+    },
+    {
+      "slug": "intercom",
+      "brand": "Intercom",
+      "category": "Design & Productivity",
+      "summary": "Customer messaging. Friendly blue palette, conversational UI patterns",
+      "local_path": "references/design-md/intercom/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/intercom/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/intercom/"
+    },
+    {
+      "slug": "kraken",
+      "brand": "Kraken",
+      "category": "Fintech & Crypto",
+      "summary": "Crypto trading platform. Purple-accented dark UI, data-dense dashboards",
+      "local_path": "references/design-md/kraken/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/kraken/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/kraken/"
+    },
+    {
+      "slug": "lamborghini",
+      "brand": "Lamborghini",
+      "category": "Car Brands",
+      "summary": "Luxury automotive. True black cathedral, gold accent, LamboType custom Neo-Grotesk",
+      "local_path": "references/design-md/lamborghini/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/lamborghini/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/lamborghini/"
+    },
+    {
+      "slug": "linear.app",
+      "brand": "Linear",
+      "category": "Developer Tools & Platforms",
+      "summary": "Project management for engineers. Ultra-minimal, precise, purple accent",
+      "local_path": "references/design-md/linear.app/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/linear.app/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/linear.app/"
+    },
+    {
+      "slug": "lovable",
+      "brand": "Lovable",
+      "category": "Developer Tools & Platforms",
+      "summary": "AI full-stack builder. Playful gradients, friendly dev aesthetic",
+      "local_path": "references/design-md/lovable/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/lovable/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/lovable/"
+    },
+    {
+      "slug": "minimax",
+      "brand": "Minimax",
+      "category": "AI & Machine Learning",
+      "summary": "AI model provider. Bold dark interface with neon accents",
+      "local_path": "references/design-md/minimax/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/minimax/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/minimax/"
+    },
+    {
+      "slug": "mintlify",
+      "brand": "Mintlify",
+      "category": "Developer Tools & Platforms",
+      "summary": "Documentation platform. Clean, green-accented, reading-optimized",
+      "local_path": "references/design-md/mintlify/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/mintlify/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/mintlify/"
+    },
+    {
+      "slug": "miro",
+      "brand": "Miro",
+      "category": "Design & Productivity",
+      "summary": "Visual collaboration. Bright yellow accent, infinite canvas aesthetic",
+      "local_path": "references/design-md/miro/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/miro/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/miro/"
+    },
+    {
+      "slug": "mistral.ai",
+      "brand": "Mistral AI",
+      "category": "AI & Machine Learning",
+      "summary": "Open-weight LLM provider. French-engineered minimalism, purple-toned",
+      "local_path": "references/design-md/mistral.ai/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/mistral.ai/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/mistral.ai/"
+    },
+    {
+      "slug": "mongodb",
+      "brand": "MongoDB",
+      "category": "Infrastructure & Cloud",
+      "summary": "Document database. Green leaf branding, developer documentation focus",
+      "local_path": "references/design-md/mongodb/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/mongodb/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/mongodb/"
+    },
+    {
+      "slug": "notion",
+      "brand": "Notion",
+      "category": "Design & Productivity",
+      "summary": "All-in-one workspace. Warm minimalism, serif headings, soft surfaces",
+      "local_path": "references/design-md/notion/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/notion/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/notion/"
+    },
+    {
+      "slug": "nvidia",
+      "brand": "NVIDIA",
+      "category": "Enterprise & Consumer",
+      "summary": "GPU computing. Green-black energy, technical power aesthetic",
+      "local_path": "references/design-md/nvidia/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/nvidia/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/nvidia/"
+    },
+    {
+      "slug": "ollama",
+      "brand": "Ollama",
+      "category": "AI & Machine Learning",
+      "summary": "Run LLMs locally. Terminal-first, monochrome simplicity",
+      "local_path": "references/design-md/ollama/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/ollama/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/ollama/"
+    },
+    {
+      "slug": "opencode.ai",
+      "brand": "OpenCode AI",
+      "category": "AI & Machine Learning",
+      "summary": "AI coding platform. Developer-centric dark theme",
+      "local_path": "references/design-md/opencode.ai/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/opencode.ai/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/opencode.ai/"
+    },
+    {
+      "slug": "pinterest",
+      "brand": "Pinterest",
+      "category": "Design & Productivity",
+      "summary": "Visual discovery platform. Red accent, masonry grid, image-first",
+      "local_path": "references/design-md/pinterest/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/pinterest/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/pinterest/"
+    },
+    {
+      "slug": "posthog",
+      "brand": "PostHog",
+      "category": "Developer Tools & Platforms",
+      "summary": "Product analytics. Playful hedgehog branding, developer-friendly dark UI",
+      "local_path": "references/design-md/posthog/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/posthog/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/posthog/"
+    },
+    {
+      "slug": "raycast",
+      "brand": "Raycast",
+      "category": "Developer Tools & Platforms",
+      "summary": "Productivity launcher. Sleek dark chrome, vibrant gradient accents",
+      "local_path": "references/design-md/raycast/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/raycast/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/raycast/"
+    },
+    {
+      "slug": "renault",
+      "brand": "Renault",
+      "category": "Car Brands",
+      "summary": "French automotive. Vivid aurora gradients, NouvelR proprietary typeface, zero-radius buttons",
+      "local_path": "references/design-md/renault/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/renault/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/renault/"
+    },
+    {
+      "slug": "replicate",
+      "brand": "Replicate",
+      "category": "AI & Machine Learning",
+      "summary": "Run ML models via API. Clean white canvas, code-forward",
+      "local_path": "references/design-md/replicate/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/replicate/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/replicate/"
+    },
+    {
+      "slug": "resend",
+      "brand": "Resend",
+      "category": "Developer Tools & Platforms",
+      "summary": "Email API for developers. Minimal dark theme, monospace accents",
+      "local_path": "references/design-md/resend/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/resend/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/resend/"
+    },
+    {
+      "slug": "revolut",
+      "brand": "Revolut",
+      "category": "Fintech & Crypto",
+      "summary": "Digital banking. Sleek dark interface, gradient cards, fintech precision",
+      "local_path": "references/design-md/revolut/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/revolut/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/revolut/"
+    },
+    {
+      "slug": "runwayml",
+      "brand": "RunwayML",
+      "category": "AI & Machine Learning",
+      "summary": "AI video generation. Cinematic dark UI, media-rich layout",
+      "local_path": "references/design-md/runwayml/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/runwayml/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/runwayml/"
+    },
+    {
+      "slug": "sanity",
+      "brand": "Sanity",
+      "category": "Infrastructure & Cloud",
+      "summary": "Headless CMS. Red accent, content-first editorial layout",
+      "local_path": "references/design-md/sanity/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/sanity/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/sanity/"
+    },
+    {
+      "slug": "sentry",
+      "brand": "Sentry",
+      "category": "Developer Tools & Platforms",
+      "summary": "Error monitoring. Dark dashboard, data-dense, pink-purple accent",
+      "local_path": "references/design-md/sentry/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/sentry/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/sentry/"
+    },
+    {
+      "slug": "spacex",
+      "brand": "SpaceX",
+      "category": "Enterprise & Consumer",
+      "summary": "Space technology. Stark black and white, full-bleed imagery, futuristic",
+      "local_path": "references/design-md/spacex/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/spacex/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/spacex/"
+    },
+    {
+      "slug": "spotify",
+      "brand": "Spotify",
+      "category": "Enterprise & Consumer",
+      "summary": "Music streaming. Vibrant green on dark, bold type, album-art-driven",
+      "local_path": "references/design-md/spotify/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/spotify/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/spotify/"
+    },
+    {
+      "slug": "stripe",
+      "brand": "Stripe",
+      "category": "Infrastructure & Cloud",
+      "summary": "Payment infrastructure. Signature purple gradients, weight-300 elegance",
+      "local_path": "references/design-md/stripe/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/stripe/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/stripe/"
+    },
+    {
+      "slug": "supabase",
+      "brand": "Supabase",
+      "category": "Developer Tools & Platforms",
+      "summary": "Open-source Firebase alternative. Dark emerald theme, code-first",
+      "local_path": "references/design-md/supabase/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/supabase/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/supabase/"
+    },
+    {
+      "slug": "superhuman",
+      "brand": "Superhuman",
+      "category": "Developer Tools & Platforms",
+      "summary": "Fast email client. Premium dark UI, keyboard-first, purple glow",
+      "local_path": "references/design-md/superhuman/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/superhuman/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/superhuman/"
+    },
+    {
+      "slug": "tencent-cloud",
+      "brand": "Tencent Cloud",
+      "category": "Tencent",
+      "summary": "Cloud platform. Blue-led enterprise marketing with luminous AI-era gradients.",
+      "local_path": "references/design-md/tencent-cloud/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/tencent-cloud/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/tencent-cloud/"
+    },
+    {
+      "slug": "tesla",
+      "brand": "Tesla",
+      "category": "Car Brands",
+      "summary": "Electric vehicles. Radical subtraction, cinematic full-viewport photography, Universal Sans",
+      "local_path": "references/design-md/tesla/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/tesla/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/tesla/"
+    },
+    {
+      "slug": "together.ai",
+      "brand": "Together AI",
+      "category": "AI & Machine Learning",
+      "summary": "Open-source AI infrastructure. Technical, blueprint-style design",
+      "local_path": "references/design-md/together.ai/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/together.ai/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/together.ai/"
+    },
+    {
+      "slug": "uber",
+      "brand": "Uber",
+      "category": "Enterprise & Consumer",
+      "summary": "Mobility platform. Bold black and white, tight type, urban energy",
+      "local_path": "references/design-md/uber/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/uber/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/uber/"
+    },
+    {
+      "slug": "vercel",
+      "brand": "Vercel",
+      "category": "Developer Tools & Platforms",
+      "summary": "Frontend deployment platform. Black and white precision, Geist font",
+      "local_path": "references/design-md/vercel/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/vercel/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/vercel/"
+    },
+    {
+      "slug": "voltagent",
+      "brand": "VoltAgent",
+      "category": "AI & Machine Learning",
+      "summary": "AI agent framework. Void-black canvas, emerald accent, terminal-native",
+      "local_path": "references/design-md/voltagent/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/voltagent/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/voltagent/"
+    },
+    {
+      "slug": "warp",
+      "brand": "Warp",
+      "category": "Developer Tools & Platforms",
+      "summary": "Modern terminal. Dark IDE-like interface, block-based command UI",
+      "local_path": "references/design-md/warp/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/warp/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/warp/"
+    },
+    {
+      "slug": "webflow",
+      "brand": "Webflow",
+      "category": "Design & Productivity",
+      "summary": "Visual web builder. Blue-accented, polished marketing site aesthetic",
+      "local_path": "references/design-md/webflow/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/webflow/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/webflow/"
+    },
+    {
+      "slug": "wecom",
+      "brand": "WeCom",
+      "category": "Tencent",
+      "summary": "Enterprise collaboration product. Airy blue-white trust aesthetic with soft atmospheric gradients.",
+      "local_path": "references/design-md/wecom/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/wecom/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/wecom/"
+    },
+    {
+      "slug": "wise",
+      "brand": "Wise",
+      "category": "Fintech & Crypto",
+      "summary": "International money transfer. Bright green accent, friendly and clear",
+      "local_path": "references/design-md/wise/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/wise/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/wise/"
+    },
+    {
+      "slug": "x.ai",
+      "brand": "xAI",
+      "category": "AI & Machine Learning",
+      "summary": "Elon Musk's AI lab. Stark monochrome, futuristic minimalism",
+      "local_path": "references/design-md/x.ai/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/x.ai/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/x.ai/"
+    },
+    {
+      "slug": "zapier",
+      "brand": "Zapier",
+      "category": "Developer Tools & Platforms",
+      "summary": "Automation platform. Warm orange, friendly illustration-driven",
+      "local_path": "references/design-md/zapier/DESIGN.md",
+      "source_path": "/Users/cc/Documents/GitHub/awesome-design-md/design-md/zapier/DESIGN.md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md/tree/main/design-md/zapier/"
+    }
+  ]
+}
